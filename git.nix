@@ -9,7 +9,7 @@
         email = "你的邮箱@example.com";
       };
       init.defaultBranch = "main";
-    }
+    };
   };
 }
 

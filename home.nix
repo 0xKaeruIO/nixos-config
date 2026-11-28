@@ -1,7 +1,7 @@
 { config, pkgs, ... }:
 
 {
-  imports = [ ./neovim.nix ./zsh.nix ];
+  imports = [ ./neovim.nix ./zsh.nix ./git.nix ];
   home.username = "nixos";
   home.homeDirectory = "/home/nixos";
 
