@@ -6,7 +6,7 @@
     settings = {
       user = {
         name = "ricedev";
-        email = "你的邮箱@example.com";
+        email = "2064338943@qq.com";
       };
       init.defaultBranch = "main";
     };
