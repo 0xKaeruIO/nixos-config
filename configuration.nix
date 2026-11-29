@@ -17,13 +17,16 @@
   # 默认用户名
   wsl.defaultUser = "nixos";
   # 不引入windows的路径
-  wsl.interop.includePath = false;
+  wsl.interop.includePath = true;
   # 开启nix command 和 flakes,剩下的配置主要使用flakes和home manager了
   nix.settings.experimental-features = [ "nix-command" "flakes" ];
   environment.systemPackages = with pkgs; [
     git
     tree
     zsh
+    wget
+    curl
+    upx
     # 启用neovim,neovim的配置交给了home manager
     neovim
 #    oh-my-zsh
