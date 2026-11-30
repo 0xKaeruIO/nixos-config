@@ -10,6 +10,8 @@
     ripgrep
     htop
     bat
+    google-chrome
+    vscode
   ];
 
   programs.git.enable = true;
