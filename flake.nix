@@ -39,5 +39,18 @@
           }
       ];
     };
+    nixosConfigurations.server = nixpkgs.lib.nixosSystem {
+      modules = [
+          ./hosts/server/configuration.nix
+          ./hosts/server/hardware-configuration.nix
+          home-manager.nixosModules.home-manager
+          {
+            home-manager.useGlobalPkgs = true;
+            home-manager.useUserPackages = true;
+            home-manager.users.root = import ./home-manager/server/home.nix;
+          }
+      ];
+    };
+
   };
 }
