@@ -4,7 +4,7 @@
   environment.systemPackages = [ pkgs.nginx ];
 
   networking.firewall.allowedTCPPorts = [ 5555 ];
-
+  networking.firewall.a
 
   services.nginx = {
     enable = true;
