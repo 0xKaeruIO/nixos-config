@@ -23,7 +23,7 @@
         {
           home-manager.useGlobalPkgs = true;
           home-manager.useUserPackages = true;
-          home-manager.users.nixos = import ./home-manager/home.nix;
+          home-manager.users.nixos = import ./home-manager/wsl/home.nix;
         }
       ];
     };
@@ -35,7 +35,7 @@
           {
             home-manager.useGlobalPkgs = true;
             home-manager.useUserPackages = true;
-            home-manager.users.nixos = import ./home-manager/home.nix;
+            home-manager.users.nixos = import ./home-manager/desktop/home.nix;
           }
       ];
     };
