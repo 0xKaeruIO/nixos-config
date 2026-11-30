@@ -94,7 +94,9 @@
     pciutils 
     nix-ld
     net-tools
-    upx 
+    upx
+    ripgrep
+    fd
   ];
 
   programs.nix-ld = {
