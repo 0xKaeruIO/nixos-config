@@ -19,7 +19,7 @@
       gopls
     ];
 
-    extraLuaConfig = ''
+    initLua = ''
       -- 把空格键设为 Leader 前缀键
       vim.g.mapleader = " "
 
