@@ -9,6 +9,7 @@
     tree
     ripgrep
     htop
+    bat
   ];
 
   programs.git.enable = true;
@@ -19,5 +20,6 @@
     enableZshIntegration = true;
     nix-direnv.enable = true;
   };
+  programs.bat.enable = true;
   home.stateVersion = "26.05";
 }

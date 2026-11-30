@@ -16,7 +16,10 @@
       PROMPT='$(nix_shell_info)'"$PROMPT"
     '';
     autosuggestion.enable = true;     # 灰色历史命令自动补全（按右方向键采纳）
-      syntaxHighlighting.enable = true; # 命令输对变绿、输错变红
+    shellAliases = {
+      cat="bat";
+    };
+    syntaxHighlighting.enable = true; # 命令输对变绿、输错变红
       oh-my-zsh = {
         enable = true;
         theme = "robbyrussell";
