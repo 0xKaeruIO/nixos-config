@@ -20,6 +20,7 @@
   wsl.interop.includePath = true;
   # 开启nix command 和 flakes,剩下的配置主要使用flakes和home manager了
   nix.settings.experimental-features = [ "nix-command" "flakes" ];
+  nixpkgs.hostPlatform = "x86_64-linux";
   environment.systemPackages = with pkgs; [
     git
     tree
