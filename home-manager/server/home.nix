@@ -10,6 +10,8 @@
     ripgrep
     htop
     bat
+    steamcmd
+    steam
   ];
 
   programs.git.enable = true;

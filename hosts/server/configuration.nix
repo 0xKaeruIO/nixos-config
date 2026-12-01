@@ -7,6 +7,7 @@
   ./docker.nix
   ./nginx.nix
   ./1panel.nix
+  ./nvidia.nix
   ];
 
   # 1. 引导：仅写入 /dev/sda1，绝对不修改主板 UEFI NVRAM
@@ -55,6 +56,8 @@
     ];
     experimental-features = [ "nix-command" "flakes" ];
   };
+  # 允许unfree packages
+  nixpkgs.config.allowUnfree = true;
 
 
   environment.systemPackages = with pkgs; [
@@ -70,6 +73,14 @@
     upx
     ripgrep
     fd
+    tmux
+    opencode
+    gcc
+    gfortran
+    cmake
+    gnumake
+    nvidia-container-toolkit
+    nvidia-modprobe
   ];
 
   programs.nix-ld = {
