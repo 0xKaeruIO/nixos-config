@@ -30,6 +30,16 @@
 
   # 4. 防火墙与 SSH（端口 1422，仅公钥登录）
   networking.firewall.enable = true;
-  networking.firewall.allowedTCPPorts = [ 1422 8051 82 9876 ];
-
+  networking.firewall.allowedTCPPorts = [ 
+  # ssh port
+  1422
+  # remote
+  8051
+  # file server
+  82
+  #ddns go
+  9876
+  # zed
+  9867
+  ];
 }

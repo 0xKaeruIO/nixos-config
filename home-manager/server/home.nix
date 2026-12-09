@@ -1,7 +1,11 @@
-{ config, pkgs, ... }:
+{ config, pkgs, nixvim, ... }:
 
 {
-  imports = [ ./software/neovim.nix ./software/zsh.nix ./software/git.nix ];
+  imports = [ 
+    ./software/neovim.nix
+    ./software/zsh.nix
+    ./software/git.nix
+  ];
   home.username = "root";
   home.homeDirectory = "/root";
 
@@ -12,6 +16,10 @@
     bat
     steamcmd
     steam
+    zed
+    nixfmt
+    nixd
+    
   ];
 
   programs.git.enable = true;
@@ -24,5 +32,7 @@
   };
   programs.bat.enable = true;
   programs.zsh.enable = true;
+  
+  
   home.stateVersion = "26.05";
 }

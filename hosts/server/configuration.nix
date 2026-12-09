@@ -61,7 +61,7 @@
 
 
   environment.systemPackages = with pkgs; [
-    neovim 
+    neovim
     git 
     curl 
     htop 
@@ -81,6 +81,7 @@
     gnumake
     nvidia-container-toolkit
     nvidia-modprobe
+    openssl
   ];
 
   programs.nix-ld = {
