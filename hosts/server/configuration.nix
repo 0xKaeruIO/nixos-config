@@ -20,8 +20,9 @@
     enable = true;
     ports = [ 1422 ];
     settings = {
-      PermitRootLogin = "prohibit-password";
-      PasswordAuthentication = false;
+#      PermitRootLogin = "prohibit-password";
+      PermitRootLogin = "yes";
+      PasswordAuthentication = true;
     };
   };
 
